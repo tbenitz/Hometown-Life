@@ -1,0 +1,17 @@
+{
+  "name": "hometown-life",
+  "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.js"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "6.0.0",
+    "@fontsource/fraunces": "6.0.0",
+    "esbuild": "0.28.2",
+    "lucide": "0.468.0",
+    "three": "0.180.0"
+  }
+}
